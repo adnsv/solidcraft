@@ -1,0 +1,6 @@
+{
+  "text_variables": {
+    "PART_LIB": "${KIPRJMOD}/../lib",
+    "MORE_PARTS": "${PART_LIB}"
+  }
+}
